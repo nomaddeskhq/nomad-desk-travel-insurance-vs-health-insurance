@@ -1,0 +1,4 @@
+site_name: Nomad Desk - Travel Insurance vs Long-Term Health Insurance
+docs_dir: docs/docs
+theme:
+  name: readthedocs
